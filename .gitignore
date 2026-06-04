@@ -1,0 +1,13 @@
+# Quarto rendered output
+/_site/
+/.quarto/
+
+# R artifacts
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# macOS noise
+.DS_Store
+**/*.quarto_ipynb
