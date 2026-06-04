@@ -1,1 +1,1 @@
-Sitemap: https://your-website-url.example.com/sitemap.xml
+Sitemap: https://github.com/pdope12/my-quarto-blog/sitemap.xml
